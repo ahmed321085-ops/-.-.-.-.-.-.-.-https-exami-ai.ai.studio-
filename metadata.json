@@ -1,0 +1,6 @@
+{
+  "name": "Examify AI",
+  "description": "Intelligent AI-powered exam generation platform for educators to analyze curricula, build structured exams, edit with AI assistance, and export print-ready A4 PDF and Word documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
